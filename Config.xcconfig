@@ -1,0 +1,16 @@
+// ShortFeed build settings.
+//
+// Add your Pexels API key below (no quotes). Get one free at
+// https://www.pexels.com/api/. Do NOT commit your real key — copy this file to
+// Config.local.xcconfig (gitignored) and override there if you prefer.
+
+PEXELS_API_KEY = REPLACE_WITH_YOUR_PEXELS_API_KEY
+
+// Standard build settings.
+IPHONEOS_DEPLOYMENT_TARGET = 16.0
+SWIFT_VERSION = 5.9
+PRODUCT_BUNDLE_IDENTIFIER = com.shortfeed.app
+PRODUCT_NAME = ShortFeed
+CODE_SIGN_STYLE = Automatic
+TARGETED_DEVICE_FAMILY = 1
+ENABLE_USER_SCRIPT_SANDBOXING = YES

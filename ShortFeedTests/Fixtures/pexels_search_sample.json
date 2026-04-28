@@ -1,0 +1,63 @@
+{
+  "page": 1,
+  "per_page": 2,
+  "total_results": 2,
+  "url": "https://www.pexels.com/videos/",
+  "videos": [
+    {
+      "id": 1234567,
+      "width": 1920,
+      "height": 1080,
+      "url": "https://www.pexels.com/video/sample-1234567/",
+      "image": "https://images.pexels.com/videos/1234567/free-video-1234567.jpg",
+      "duration": 15,
+      "user": {
+        "id": 999,
+        "name": "Jane Doe",
+        "url": "https://www.pexels.com/@jane-doe"
+      },
+      "video_files": [
+        {
+          "id": 1,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "link": "https://videos.pexels.com/video-files/1234567/1234567-hd_1280_720_30fps.mp4"
+        },
+        {
+          "id": 2,
+          "quality": "sd",
+          "file_type": "video/mp4",
+          "width": 640,
+          "height": 360,
+          "link": "https://videos.pexels.com/video-files/1234567/1234567-sd_640_360_30fps.mp4"
+        }
+      ]
+    },
+    {
+      "id": 7654321,
+      "width": 1080,
+      "height": 1920,
+      "url": "https://www.pexels.com/video/sample-7654321/",
+      "image": "https://images.pexels.com/videos/7654321/free-video-7654321.jpg",
+      "duration": 22,
+      "user": {
+        "id": 1001,
+        "name": "John Smith",
+        "url": "https://www.pexels.com/@john-smith"
+      },
+      "video_files": [
+        {
+          "id": 3,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "link": "https://videos.pexels.com/video-files/7654321/7654321-hd.mp4"
+        }
+      ]
+    }
+  ],
+  "next_page": "https://api.pexels.com/videos/search/?page=2"
+}

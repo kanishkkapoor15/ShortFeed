@@ -1,0 +1,12 @@
+"retry" = "Retry";
+"feed.load_error" = "Couldn't load feed";
+"video.play_error" = "Couldn't play this video";
+"video.no_playable_file" = "No playable file in this video.";
+"profile.following" = "Following";
+"profile.followers" = "Followers";
+"profile.likes" = "Likes";
+"profile.videos" = "Videos";
+"profile.placeholder.title" = "Sign in to see your profile";
+"profile.placeholder.body" = "Tap any @username in the feed to view that creator's profile.";
+"tab.home" = "Home";
+"tab.profile" = "Profile";
